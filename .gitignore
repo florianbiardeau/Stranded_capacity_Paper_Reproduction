@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Sorties d'entraînement (volumineuses, régénérables)
+# Motifs ancrés à la racine : un "data/" ou un "runs/" non ancré s'applique à TOUTES
+# les profondeurs et avait retiré 28 fichiers sources du supplément des auteurs du
+# dépôt public (R-YOLO/ultralytics/data/, R-D-FINE/src/data/) : un clone propre ne
+# pouvait plus importer ultralytics. Ne pas dé-ancrer ces motifs.
+/runs/
+/weights/
+/experiments/results/runs/
+/experiments/results/logs/
+*.pt
+*.pth
+*.onnx
+*.engine
+*.ckpt
+
+# Données (VisDrone se télécharge à part, jamais dans le dépôt)
+/data/
+/datasets/
+*.zip
+*.tar.gz
+
+# Logs et sorties locales
+*.log
+/logs/
+wandb/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Config locale / secrets
+.env
+
+# Caches rediriges par experiments/env.sh (Ultralytics, matplotlib, torch, pip)
+.env-cache/
